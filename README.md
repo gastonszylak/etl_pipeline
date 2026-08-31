@@ -26,5 +26,5 @@ Esta solución automatiza el proceso de principio a fin (End-to-End), garantizan
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/tu-usuario/automated-etl-pipeline.git](https://github.com/tu-usuario/automated-etl-pipeline.git)
-   cd automated-etl-pipeline
+      git clone https://github.com/gastonszylak/etl_pipeline.git
+      cd etl_pipeline
